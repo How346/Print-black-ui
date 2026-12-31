@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vani</string>
+    <string name="accessibility_service_label">Vani WhatsApp Automation</string>
+    <string name="accessibility_service_description">Allows Vani to open WhatsApp chats or groups, type your dictated message, tap Send, and close WhatsApp automatically when triggered by your voice command.</string>
+</resources>
