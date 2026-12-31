@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f3f2ee;
+  --color-paper: #ffffff;
+  --color-mat: #e5e3dc;
+  --color-ink: #141619;
+  --color-muted: #5e6470;
+  --color-ready: #147a52;
+  --color-ready-ink: #f4fbf8;
+  --color-line: #e2dfd7;
+  --color-graphite: #17191e;
+  --font-sans: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
+  --radius-card: 1rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  body {
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}

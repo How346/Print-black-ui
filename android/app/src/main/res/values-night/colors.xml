@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0F1013</color>
+    <color name="surface">#17191E</color>
+    <color name="surface_alt">#20232B</color>
+    <color name="ink">#F2F3F5</color>
+    <color name="muted">#8E95A3</color>
+    <color name="primary">#F2F3F5</color>
+    <color name="on_primary">#101216</color>
+    <color name="primary_soft">#22252E</color>
+    <color name="line">#282C35</color>
+    <color name="ok">#46B882</color>
+    <color name="ok_soft">#162C22</color>
+    <color name="warn">#DDA755</color>
+    <color name="warn_soft">#2E2415</color>
+    <color name="err">#E06C65</color>
+    <color name="err_soft">#311A19</color>
+    <color name="idle">#6C7380</color>
+    <color name="preview_bg">#0A0B0E</color>
+    <color name="sheet_white">#FFFFFF</color>
+</resources>
